@@ -1,3 +1,4 @@
 Welcome to the dapolis-pong wiki!
 
-[[References]]
+Links:
+* [[References]] - useful links used in research
